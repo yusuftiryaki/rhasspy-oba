@@ -1,0 +1,45 @@
+{
+    "handle": {
+        "remote": {
+            "url": "http://assistant-en:5005/handle-intent",
+            "intent_not_recognized_url": "http://assistant-en:5005/intent-not-recognized"
+        },
+        "system": "remote"
+    },
+    "intent": {
+        "system": "fsticuffs"
+    },
+    "microphone": {
+        "arecord": {
+            "device": "pulse"
+        },
+        "system": "arecord"
+    },
+    "sounds": {
+        "aplay": {
+            "device": "pulse"
+        },
+        "system": "aplay"
+    },
+    "speech_to_text": {
+        "system": "vosk"
+    },
+    "text_to_speech": {
+        "system": "flite"
+    },
+    "wake": {
+        "raven": {
+            "probability_threshold": 0.5,
+            "keywords": {
+                "oba": {
+                    "enabled": true
+                }
+            }
+        },
+        "system": "raven"
+    },
+    "dialogue": {
+        "system": "rhasspy",
+        "session_timeout": 120
+    }
+}

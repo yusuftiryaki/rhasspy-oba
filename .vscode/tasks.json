@@ -1,0 +1,118 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "docker: build assistant-en",
+      "type": "shell",
+      "command": "docker compose build assistant-en",
+      "problemMatcher": []
+    },
+    {
+      "label": "docker: build assistant-tr",
+      "type": "shell",
+      "command": "docker compose build assistant-tr",
+      "problemMatcher": []
+    },
+    {
+      "label": "docker: build rhasspy-en",
+      "type": "shell",
+      "command": "docker compose build rhasspy-en",
+      "problemMatcher": []
+    },
+    {
+      "label": "docker: build rhasspy-tr",
+      "type": "shell",
+      "command": "docker compose build rhasspy-tr",
+      "problemMatcher": []
+    },
+
+    {
+      "label": "docker: up assistant-en",
+      "type": "shell",
+      "command": "docker compose up -d assistant-en",
+      "problemMatcher": [],
+      "group": "build"
+    },
+    {
+      "label": "docker: up assistant-tr",
+      "type": "shell",
+      "command": "docker compose up -d assistant-tr",
+      "problemMatcher": [],
+      "group": "build"
+    },
+    {
+      "label": "docker: up rhasspy-en",
+      "type": "shell",
+      "command": "docker compose up -d rhasspy-en",
+      "problemMatcher": [],
+      "group": "build"
+    },
+    {
+      "label": "docker: up rhasspy-tr",
+      "type": "shell",
+      "command": "docker compose up -d rhasspy-tr",
+      "problemMatcher": [],
+      "group": "build"
+    },
+
+    {
+      "label": "docker: down assistant-en",
+      "type": "shell",
+      "command": "docker compose stop assistant-en && docker compose rm -f assistant-en",
+      "problemMatcher": [],
+      "group": "test"
+    },
+    {
+      "label": "docker: down assistant-tr",
+      "type": "shell",
+      "command": "docker compose stop assistant-tr && docker compose rm -f assistant-tr",
+      "problemMatcher": [],
+      "group": "test"
+    },
+    {
+      "label": "docker: down rhasspy-en",
+      "type": "shell",
+      "command": "docker compose stop rhasspy-en && docker compose rm -f rhasspy-en",
+      "problemMatcher": [],
+      "group": "test"
+    },
+    {
+      "label": "docker: down rhasspy-tr",
+      "type": "shell",
+      "command": "docker compose stop rhasspy-tr && docker compose rm -f rhasspy-tr",
+      "problemMatcher": [],
+      "group": "test"
+    },
+
+    {
+      "label": "docker: build all",
+      "type": "shell",
+      "command": "docker compose build",
+      "problemMatcher": [],
+      "group": "build"
+    },
+    {
+      "label": "docker: up all",
+      "type": "shell",
+      "command": "docker compose up -d",
+      "problemMatcher": [],
+      "group": "build",
+      "dependsOn": [
+        "docker: build all"
+      ]
+    },
+    {
+      "label": "docker: down all",
+      "type": "shell",
+      "command": "docker compose down",
+      "problemMatcher": [],
+      "group": "test"
+    },
+    {
+      "label": "docker: logs follow (all)",
+      "type": "shell",
+      "command": "docker compose logs -f",
+      "problemMatcher": []
+    }
+  ]
+}

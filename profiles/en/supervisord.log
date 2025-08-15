@@ -1,0 +1,180 @@
+2025-08-14 16:23:24,914 CRIT Supervisor is running as root.  Privileges were not dropped because no user is specified in the config file.  If you intend to run as root, you can set user=root in the config file to avoid this message.
+2025-08-14 16:23:24,917 INFO supervisord started with pid 174
+2025-08-14 16:23:25,919 INFO spawned: 'mqtt' with pid 193
+2025-08-14 16:23:25,923 INFO spawned: 'microphone' with pid 194
+2025-08-14 16:23:25,925 INFO spawned: 'speech_to_text' with pid 195
+2025-08-14 16:23:25,929 INFO spawned: 'dialogue' with pid 196
+2025-08-14 16:23:25,938 INFO spawned: 'wake_word' with pid 199
+2025-08-14 16:23:25,942 INFO spawned: 'intent_recognition' with pid 200
+2025-08-14 16:23:25,945 INFO spawned: 'intent_handling' with pid 201
+2025-08-14 16:23:25,951 INFO spawned: 'text_to_speech' with pid 203
+2025-08-14 16:23:25,958 INFO spawned: 'speakers' with pid 206
+2025-08-14 16:23:27,025 INFO success: mqtt entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-08-14 16:23:27,025 INFO success: microphone entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-08-14 16:23:27,026 INFO success: speech_to_text entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-08-14 16:23:27,026 INFO success: dialogue entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-08-14 16:23:27,026 INFO success: wake_word entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-08-14 16:23:27,026 INFO success: intent_recognition entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-08-14 16:23:27,026 INFO success: intent_handling entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-08-14 16:23:27,026 INFO success: text_to_speech entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-08-14 16:23:27,026 INFO success: speakers entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-08-14 16:34:33,051 CRIT Supervisor is running as root.  Privileges were not dropped because no user is specified in the config file.  If you intend to run as root, you can set user=root in the config file to avoid this message.
+2025-08-14 16:34:33,056 INFO supervisord started with pid 173
+2025-08-14 16:34:34,062 INFO spawned: 'mqtt' with pid 192
+2025-08-14 16:34:34,069 INFO spawned: 'microphone' with pid 193
+2025-08-14 16:34:34,086 INFO spawned: 'speech_to_text' with pid 194
+2025-08-14 16:34:34,107 INFO spawned: 'dialogue' with pid 195
+2025-08-14 16:34:34,140 INFO spawned: 'wake_word' with pid 197
+2025-08-14 16:34:34,148 INFO spawned: 'intent_recognition' with pid 198
+2025-08-14 16:34:34,162 INFO spawned: 'intent_handling' with pid 203
+2025-08-14 16:34:34,200 INFO spawned: 'text_to_speech' with pid 209
+2025-08-14 16:34:34,226 INFO spawned: 'speakers' with pid 216
+2025-08-14 16:34:35,281 INFO success: mqtt entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-08-14 16:34:35,282 INFO success: microphone entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-08-14 16:34:35,282 INFO success: speech_to_text entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-08-14 16:34:35,283 INFO success: dialogue entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-08-14 16:34:35,284 INFO success: wake_word entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-08-14 16:34:35,284 INFO success: intent_recognition entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-08-14 16:34:35,285 INFO success: intent_handling entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-08-14 16:34:35,287 INFO success: text_to_speech entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-08-14 16:34:35,287 INFO success: speakers entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-08-14 16:34:41,703 CRIT Supervisor is running as root.  Privileges were not dropped because no user is specified in the config file.  If you intend to run as root, you can set user=root in the config file to avoid this message.
+2025-08-14 16:34:41,711 INFO supervisord started with pid 174
+2025-08-14 16:34:42,724 INFO spawned: 'mqtt' with pid 193
+2025-08-14 16:34:42,738 INFO spawned: 'microphone' with pid 194
+2025-08-14 16:34:42,743 INFO spawned: 'speech_to_text' with pid 195
+2025-08-14 16:34:42,745 INFO spawned: 'dialogue' with pid 196
+2025-08-14 16:34:42,748 INFO spawned: 'wake_word' with pid 197
+2025-08-14 16:34:42,798 INFO spawned: 'intent_recognition' with pid 199
+2025-08-14 16:34:42,816 INFO spawned: 'intent_handling' with pid 203
+2025-08-14 16:34:42,818 INFO spawned: 'text_to_speech' with pid 206
+2025-08-14 16:34:42,866 INFO spawned: 'speakers' with pid 218
+2025-08-14 16:34:43,871 INFO success: mqtt entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-08-14 16:34:43,871 INFO success: microphone entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-08-14 16:34:43,871 INFO success: speech_to_text entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-08-14 16:34:43,871 INFO success: dialogue entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-08-14 16:34:43,882 INFO success: wake_word entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-08-14 16:34:43,882 INFO success: intent_recognition entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-08-14 16:34:43,883 INFO success: intent_handling entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-08-14 16:34:43,883 INFO success: text_to_speech entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-08-14 16:34:43,884 INFO success: speakers entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-08-14 16:41:12,192 CRIT Supervisor is running as root.  Privileges were not dropped because no user is specified in the config file.  If you intend to run as root, you can set user=root in the config file to avoid this message.
+2025-08-14 16:41:12,200 INFO supervisord started with pid 174
+2025-08-14 16:41:13,203 INFO spawned: 'mqtt' with pid 193
+2025-08-14 16:41:13,211 INFO spawned: 'microphone' with pid 194
+2025-08-14 16:41:13,214 INFO spawned: 'speech_to_text' with pid 195
+2025-08-14 16:41:13,231 INFO spawned: 'dialogue' with pid 196
+2025-08-14 16:41:13,258 INFO spawned: 'wake_word' with pid 197
+2025-08-14 16:41:13,260 INFO spawned: 'intent_recognition' with pid 199
+2025-08-14 16:41:13,300 INFO spawned: 'intent_handling' with pid 202
+2025-08-14 16:41:13,307 INFO spawned: 'text_to_speech' with pid 207
+2025-08-14 16:41:13,320 INFO spawned: 'speakers' with pid 212
+2025-08-14 16:41:14,363 INFO success: mqtt entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-08-14 16:41:14,368 INFO success: microphone entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-08-14 16:41:14,369 INFO success: speech_to_text entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-08-14 16:41:14,371 INFO success: dialogue entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-08-14 16:41:14,372 INFO success: wake_word entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-08-14 16:41:14,373 INFO success: intent_recognition entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-08-14 16:41:14,374 INFO success: intent_handling entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-08-14 16:41:14,376 INFO success: text_to_speech entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-08-14 16:41:14,376 INFO success: speakers entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-08-14 16:45:59,978 CRIT Supervisor is running as root.  Privileges were not dropped because no user is specified in the config file.  If you intend to run as root, you can set user=root in the config file to avoid this message.
+2025-08-14 16:45:59,994 INFO supervisord started with pid 173
+2025-08-14 16:46:00,997 INFO spawned: 'mqtt' with pid 192
+2025-08-14 16:46:01,024 INFO spawned: 'microphone' with pid 193
+2025-08-14 16:46:01,034 INFO spawned: 'speech_to_text' with pid 194
+2025-08-14 16:46:01,094 INFO spawned: 'dialogue' with pid 197
+2025-08-14 16:46:01,097 INFO spawned: 'wake_word' with pid 199
+2025-08-14 16:46:01,175 INFO spawned: 'intent_recognition' with pid 206
+2025-08-14 16:46:01,245 INFO spawned: 'intent_handling' with pid 209
+2025-08-14 16:46:01,406 INFO spawned: 'text_to_speech' with pid 220
+2025-08-14 16:46:01,485 INFO spawned: 'speakers' with pid 227
+2025-08-14 16:46:02,492 INFO success: mqtt entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-08-14 16:46:02,492 INFO success: microphone entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-08-14 16:46:02,492 INFO success: speech_to_text entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-08-14 16:46:02,492 INFO success: dialogue entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-08-14 16:46:02,492 INFO success: wake_word entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-08-14 16:46:02,492 INFO success: intent_recognition entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-08-14 16:46:02,492 INFO success: intent_handling entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-08-14 16:46:02,493 INFO success: text_to_speech entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-08-14 16:46:02,493 INFO success: speakers entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-08-14 16:47:05,419 CRIT Supervisor is running as root.  Privileges were not dropped because no user is specified in the config file.  If you intend to run as root, you can set user=root in the config file to avoid this message.
+2025-08-14 16:47:05,430 INFO supervisord started with pid 173
+2025-08-14 16:47:06,440 INFO spawned: 'mqtt' with pid 192
+2025-08-14 16:47:06,444 INFO spawned: 'microphone' with pid 193
+2025-08-14 16:47:06,448 INFO spawned: 'speech_to_text' with pid 194
+2025-08-14 16:47:06,475 INFO spawned: 'dialogue' with pid 195
+2025-08-14 16:47:06,478 INFO spawned: 'wake_word' with pid 196
+2025-08-14 16:47:06,493 INFO spawned: 'intent_recognition' with pid 197
+2025-08-14 16:47:06,530 INFO spawned: 'intent_handling' with pid 201
+2025-08-14 16:47:06,547 INFO spawned: 'text_to_speech' with pid 204
+2025-08-14 16:47:06,550 INFO spawned: 'speakers' with pid 205
+2025-08-14 16:47:07,567 INFO success: mqtt entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-08-14 16:47:07,567 INFO success: microphone entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-08-14 16:47:07,595 INFO success: speech_to_text entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-08-14 16:47:07,595 INFO success: dialogue entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-08-14 16:47:07,595 INFO success: wake_word entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-08-14 16:47:07,596 INFO success: intent_recognition entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-08-14 16:47:07,596 INFO success: intent_handling entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-08-14 16:47:07,596 INFO success: text_to_speech entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-08-14 16:47:07,596 INFO success: speakers entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-08-14 16:49:16,886 CRIT Supervisor is running as root.  Privileges were not dropped because no user is specified in the config file.  If you intend to run as root, you can set user=root in the config file to avoid this message.
+2025-08-14 16:49:16,891 INFO supervisord started with pid 172
+2025-08-14 16:49:17,901 INFO spawned: 'mqtt' with pid 191
+2025-08-14 16:49:17,905 INFO spawned: 'microphone' with pid 192
+2025-08-14 16:49:17,919 INFO spawned: 'speech_to_text' with pid 193
+2025-08-14 16:49:17,944 INFO spawned: 'dialogue' with pid 194
+2025-08-14 16:49:17,961 INFO spawned: 'wake_word' with pid 198
+2025-08-14 16:49:17,992 INFO spawned: 'intent_recognition' with pid 202
+2025-08-14 16:49:18,012 INFO spawned: 'intent_handling' with pid 205
+2025-08-14 16:49:18,029 INFO spawned: 'text_to_speech' with pid 206
+2025-08-14 16:49:18,051 INFO spawned: 'speakers' with pid 208
+2025-08-14 16:49:19,062 INFO success: mqtt entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-08-14 16:49:19,062 INFO success: microphone entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-08-14 16:49:19,063 INFO success: speech_to_text entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-08-14 16:49:19,063 INFO success: dialogue entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-08-14 16:49:19,064 INFO success: wake_word entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-08-14 16:49:19,065 INFO success: intent_recognition entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-08-14 16:49:19,065 INFO success: intent_handling entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-08-14 16:49:19,066 INFO success: text_to_speech entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-08-14 16:49:19,067 INFO success: speakers entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-08-15 10:18:31,514 CRIT Supervisor is running as root.  Privileges were not dropped because no user is specified in the config file.  If you intend to run as root, you can set user=root in the config file to avoid this message.
+2025-08-15 10:18:31,519 INFO supervisord started with pid 173
+2025-08-15 10:18:32,522 INFO spawned: 'mqtt' with pid 192
+2025-08-15 10:18:32,532 INFO spawned: 'microphone' with pid 193
+2025-08-15 10:18:32,535 INFO spawned: 'speech_to_text' with pid 194
+2025-08-15 10:18:32,541 INFO spawned: 'dialogue' with pid 195
+2025-08-15 10:18:32,544 INFO spawned: 'wake_word' with pid 196
+2025-08-15 10:18:32,557 INFO spawned: 'intent_recognition' with pid 198
+2025-08-15 10:18:32,560 INFO spawned: 'intent_handling' with pid 199
+2025-08-15 10:18:32,566 INFO spawned: 'text_to_speech' with pid 200
+2025-08-15 10:18:32,576 INFO spawned: 'speakers' with pid 203
+2025-08-15 10:18:33,747 INFO success: mqtt entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-08-15 10:18:33,748 INFO success: microphone entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-08-15 10:18:33,748 INFO success: speech_to_text entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-08-15 10:18:33,750 INFO success: dialogue entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-08-15 10:18:33,751 INFO success: wake_word entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-08-15 10:18:33,751 INFO success: intent_recognition entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-08-15 10:18:33,751 INFO success: intent_handling entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-08-15 10:18:33,751 INFO success: text_to_speech entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-08-15 10:18:33,752 INFO success: speakers entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-08-15 10:32:11,462 CRIT Supervisor is running as root.  Privileges were not dropped because no user is specified in the config file.  If you intend to run as root, you can set user=root in the config file to avoid this message.
+2025-08-15 10:32:11,473 INFO supervisord started with pid 173
+2025-08-15 10:32:12,476 INFO spawned: 'mqtt' with pid 192
+2025-08-15 10:32:12,481 INFO spawned: 'microphone' with pid 193
+2025-08-15 10:32:12,487 INFO spawned: 'speech_to_text' with pid 194
+2025-08-15 10:32:12,490 INFO spawned: 'dialogue' with pid 195
+2025-08-15 10:32:12,503 INFO spawned: 'wake_word' with pid 196
+2025-08-15 10:32:12,538 INFO spawned: 'intent_recognition' with pid 198
+2025-08-15 10:32:12,540 INFO spawned: 'intent_handling' with pid 199
+2025-08-15 10:32:12,566 INFO spawned: 'text_to_speech' with pid 206
+2025-08-15 10:32:12,569 INFO spawned: 'speakers' with pid 207
+2025-08-15 10:32:14,219 INFO success: mqtt entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-08-15 10:32:14,219 INFO success: microphone entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-08-15 10:32:14,219 INFO success: speech_to_text entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-08-15 10:32:14,219 INFO success: dialogue entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-08-15 10:32:14,219 INFO success: wake_word entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-08-15 10:32:14,219 INFO success: intent_recognition entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-08-15 10:32:14,219 INFO success: intent_handling entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-08-15 10:32:14,219 INFO success: text_to_speech entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-08-15 10:32:14,219 INFO success: speakers entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)

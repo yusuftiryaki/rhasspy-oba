@@ -1,0 +1,31 @@
+FROM rhasspy/rhasspy:2.5.11
+
+RUN set -eux; \
+    sed -i 's|deb http://deb.debian.org/debian buster|deb http://archive.debian.org/debian buster|g; s|deb http://security.debian.org/debian-security buster/updates|deb http://archive.debian.org/debian-security buster/updates|g' /etc/apt/sources.list || true; \
+    mkdir -p /var/cache/apt/amd64/archives/partial; \
+    apt-get -o Acquire::Check-Valid-Until=false update; \
+        apt-get install -y --no-install-recommends pulseaudio-utils alsa-utils libasound2-plugins espeak-ng espeak ca-certificates curl; \
+    apt-get clean; rm -rf /var/lib/apt/lists/*
+
+## Piper binary is optional; place it under /profiles/tr/piper/piper if desired
+
+# Wrapper: Turkish TTS via Piper if model exists, else fallback to espeak-ng
+RUN cat >/usr/local/bin/tts-tr <<'EOF'
+#!/usr/bin/env bash
+set -euo pipefail
+TEXT="$*"
+MODEL_DIR="/profiles/tr/piper"
+MODEL_ONNX="$MODEL_DIR/model.onnx"
+CONFIG_JSON="$MODEL_DIR/config.json"
+PIPER_BIN="piper"
+if [ -x "$MODEL_DIR/piper" ]; then
+    PIPER_BIN="$MODEL_DIR/piper"
+fi
+if command -v "$PIPER_BIN" >/dev/null 2>&1 && [ -f "$MODEL_ONNX" ] && [ -f "$CONFIG_JSON" ]; then
+    printf "%s" "$TEXT" | "$PIPER_BIN" --model "$MODEL_ONNX" --config "$CONFIG_JSON" --length_scale 1.0 --speaker 0 --output_file /dev/stdout --sentence_silence 0.25
+else
+    # Fallback to espeak-ng tuned params
+    espeak-ng --stdout -v tr+f3 -s 165 -p 50 -a 120 "$TEXT"
+fi
+EOF
+RUN chmod +x /usr/local/bin/tts-tr

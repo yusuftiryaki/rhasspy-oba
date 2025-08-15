@@ -1,0 +1,72 @@
+services:
+  rhasspy-en:
+    build:
+      context: .
+      dockerfile: Dockerfile.rhasspy-wslg
+    container_name: rhasspy-en
+    restart: unless-stopped
+    ports:
+      - "12101:12101" # Web UI (EN)
+    volumes:
+      - ./profiles:/profiles
+      - /etc/localtime:/etc/localtime:ro
+      - /mnt/wslg/PulseServer:/tmp/pulseaudio.socket
+    command: --user-profiles /profiles --profile en
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    environment:
+      - MQTT_HOST=rhasspy-en
+      - DEFAULT_CONTINUE_SESSION=1
+      - ASSISTANT_PROMPT=Anything else?
+      - PULSE_SERVER=unix:/tmp/pulseaudio.socket
+
+  rhasspy-tr:
+    build:
+      context: .
+      dockerfile: Dockerfile.rhasspy-wslg
+    container_name: rhasspy-tr
+    restart: unless-stopped
+    ports:
+      - "12102:12101" # Web UI (TR)
+    volumes:
+      - ./profiles:/profiles
+      - /etc/localtime:/etc/localtime:ro
+      - /mnt/wslg/PulseServer:/tmp/pulseaudio.socket
+    command: --user-profiles /profiles --profile tr
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    environment:
+      - MQTT_HOST=rhasspy-tr
+      - DEFAULT_CONTINUE_SESSION=1
+      - ASSISTANT_PROMPT=Başka bir şey ister misiniz?
+      - PULSE_SERVER=unix:/tmp/pulseaudio.socket
+
+  assistant-en:
+    build:
+      context: ./assistant_server
+      dockerfile: Dockerfile
+    container_name: rhasspy-assistant-en
+    restart: unless-stopped
+    environment:
+      - MQTT_HOST=rhasspy-en
+      - DEFAULT_CONTINUE_SESSION=1
+      - ASSISTANT_PROMPT=Anything else?
+      - ASSISTANT_FALLBACK_PROMPT=Could you please repeat?
+  
+    ports:
+      - "5005:5005"
+
+  assistant-tr:
+    build:
+      context: ./assistant_server
+      dockerfile: Dockerfile
+    container_name: rhasspy-assistant-tr
+    restart: unless-stopped
+    environment:
+      - MQTT_HOST=rhasspy-tr
+      - DEFAULT_CONTINUE_SESSION=1
+      - ASSISTANT_PROMPT=Başka bir şey ister misiniz?
+      - ASSISTANT_FALLBACK_PROMPT=Tekrar eder misiniz?
+  
+    ports:
+      - "5006:5005"
